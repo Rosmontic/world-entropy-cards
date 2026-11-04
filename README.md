@@ -4,9 +4,11 @@
 
 ## 文件
 
-- `cards.json`：当前 DEMO 的 28 张卡牌定义，其中 15 张 A／B／C 白板测试卡进入固定卡组；O1000 仅作为系统备用主世界生成。
+- `cards.json`：当前 DEMO 的 26 张卡牌定义；O1000 是系统备用主世界，会显示在卡牌库但不能进入玩家卡组。
+- `signatures.json`：0.13 新增署名牌数据，独立于常规卡组。
 - `schema.json`：卡牌数据结构与四维字段约束。
-- `keywords.json`：词条及程序结算口径。
+- `signature-schema.json`：署名牌数据结构与词条约束。
+- `keywords.json`：常规词条、署名词条及程序结算口径。
 - `CHANGELOG.md`：数值和文字版本记录。
 
 ## 四维字段
