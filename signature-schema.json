@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Rosmontic/world-entropy-cards/signature-schema.json",
+  "title": "世界熵署名牌数据库",
+  "type": "object",
+  "required": ["schemaVersion", "version", "language", "signatures"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "version": { "type": "string" },
+    "language": { "type": "string" },
+    "signatures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "series", "trigger", "effect", "charges", "text", "flavor"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^(0|[A-Z]+[0-9]+)$" },
+          "name": { "type": "string" },
+          "series": { "type": "string" },
+          "trigger": { "enum": ["挂载", "取胜", "巡礼", "界域", null] },
+          "effect": { "type": ["string", "null"] },
+          "charges": { "type": ["integer", "null"], "minimum": 0 },
+          "text": { "type": "string" },
+          "flavor": { "type": "string" }
+        }
+      }
+    }
+  }
+}
