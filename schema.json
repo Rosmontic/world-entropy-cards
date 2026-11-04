@@ -29,6 +29,8 @@
           },
           "keywords": { "type": "array", "items": { "type": "string" } },
           "trigger": { "type": ["string", "null"] },
+          "triggerVariant": { "enum": ["边界", "中枢", null] },
+          "triggerLimit": { "type": ["integer", "null"], "minimum": 0 },
           "effect": { "type": ["string", "null"] },
           "text": { "type": "string" },
           "flavor": { "type": "string" },
