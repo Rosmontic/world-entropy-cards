@@ -21,7 +21,8 @@
           "effect": { "type": ["string", "null"] },
           "charges": { "type": ["integer", "null"], "minimum": 0 },
           "text": { "type": "string" },
-          "flavor": { "type": "string" }
+          "flavor": { "type": "string" },
+          "art": { "type": "string", "pattern": "^[a-z0-9-]+\\.svg$" }
         }
       }
     }
